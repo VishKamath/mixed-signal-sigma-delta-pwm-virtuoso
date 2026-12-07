@@ -1,0 +1,10 @@
+# Cadence Virtuoso / Spectre / Xcelium temporary files
+*.log
+*.cdslck
+*.raw
+psf/
+xcelium.d/
+INCA_libs/
+waves.shm/
+simvision*.svcf
+.cadence/
