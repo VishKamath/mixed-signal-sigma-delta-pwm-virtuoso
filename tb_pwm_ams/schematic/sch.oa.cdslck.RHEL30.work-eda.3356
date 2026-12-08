@@ -1,0 +1,16 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.1
+LoginName                      work
+HostName                       work-eda
+ProcessIdentifier              3356
+ProcessCreationTime_UTC        1796713892
+ProcessCreationTime_Readable   Tue Dec  8 15:11:32 2026 CST
+AppIdentifier                  OA File System Design Manager
+OSType                         unix
+ReasonForPlacingEditLock       OpenAccess edit lock
+FilePathUsedToEditLock         /home/work/PWM/tb_pwm_ams/schematic/sch.oa.cdslck
+TimeEditLocked                 Tue Dec  8 15:11:38 2026 CST

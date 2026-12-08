@@ -1,0 +1,6 @@
+//systemVerilog HDL for "PWM", "deadbandtime" "systemVerilog"
+
+
+module deadbandtime ( );
+
+endmodule
